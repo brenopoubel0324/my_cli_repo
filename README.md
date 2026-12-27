@@ -1,13 +1,14 @@
 # my_cli_repo
 
-O exemplo deste repositório é o arquivo [myfile.txt](myfile.txt), com o texto
-“Projeto Fantástico”. Você pode acompanhar a mudança pelo [histórico do arquivo](https://github.com/brenopoubel0324/my_cli_repo/commits/main/myfile.txt).
+[Português do Brasil](README.pt-BR.md)
 
-Para conferir o mesmo conteúdo em uma cópia local, execute na raiz do repositório:
+Use [myfile.txt](myfile.txt) to compare a file in your working directory with its last committed version. The example text is “Projeto Fantástico”.
 
-```sh
+From the repository root, run
+
+~~~sh
 git show HEAD:myfile.txt
-```
+git diff HEAD -- myfile.txt
+~~~
 
-O comando exibe a versão do último commit da sua branch, mesmo que você tenha
-editado o arquivo localmente.
+The first command reads the committed file even when you have local edits. The second shows the difference. An empty diff means the tracked content matches HEAD. You can also [browse the file history](https://github.com/brenopoubel0324/my_cli_repo/commits/main/myfile.txt).
